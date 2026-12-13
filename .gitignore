@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# duckdb
+*.duckdb
+*.wal
+
+# vim
+*.swp
+*.swo
+*~
+
+# python (bonus task)
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
