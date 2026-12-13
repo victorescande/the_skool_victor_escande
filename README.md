@@ -52,5 +52,6 @@ duckdb -ui the_skool.duckdb
 
 | Var | Vad LLM användes till |
 | --- | --------------------- |
-| Projektstruktur, `.gitignore`, README-mall, mall för `00_ingest.sql` | Genererat med Claude som startpunkt |
-|     |                       |
+| Projektstruktur, `.gitignore`, README-mall | Genererat med Claude som startpunkt |
+| `sql/00_ingest.sql` | Claude granskade Excel-filen och tog fram range, kolumnnamn, TRIM och ignore_errors |
+| Uppgift 1–3 | Claude som bollplank: vilka kolumner och vilka fällor det finns i datan. Själva queries skrivna av mig |
