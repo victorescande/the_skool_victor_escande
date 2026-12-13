@@ -23,13 +23,28 @@
             ORDER BY not_granted DESC;
 
 -- d) Antal BEVILJADE ansökningar per utbildningsnamn inom Data/IT
-
+D SELECT program_name, COUNT(*) AS n_granted
+            FROM applications
+            WHERE decision = 'Beviljad'
+              AND education_area = 'Data/IT'
+            GROUP BY program_name
+            ORDER BY n_granted DESC;
 
 -- e) Antal AVSLAGNA ansökningar per utbildningsnamn inom Data/IT
-
+         SELECT program_name, COUNT(*) AS not_granted
+            FROM applications
+            WHERE decision = 'Avslag'
+              AND education_area = 'Data/IT'
+            GROUP BY program_name
+            ORDER BY not_granted DESC;
 
 -- f) Antal BEVILJADE ansökningar per utbildningsanordnare administrativ enhet & utbildningsnamn, inom Data/IT
-
+    D SELECT provider, program_name, COUNT(*) AS n_granted
+            FROM applications
+            WHERE decision = 'Beviljad'
+              AND education_area = 'Data/IT'
+            GROUP BY provider, program_name
+            ORDER BY n_granted DESC;
 
 -- g) Topp 5 län efter antal beviljade ansökningar
 
