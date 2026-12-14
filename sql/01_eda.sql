@@ -64,4 +64,6 @@ SELECT education_area,
             ORDER BY pct_distance DESC;
 
 -- i) Antal utbildningar som innehåller ordet AI
-
+D SELECT COUNT(DISTINCT program_name) AS n_ai_programs
+            FROM applications
+            WHERE program_name LIKE '%AI%';
