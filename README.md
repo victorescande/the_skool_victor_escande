@@ -54,4 +54,6 @@ duckdb -ui the_skool.duckdb
 | --- | --------------------- |
 | Projektstruktur, `.gitignore`, README-mall | Genererat med Claude som startpunkt |
 | `sql/00_ingest.sql` | Claude granskade Excel-filen och tog fram range, kolumnnamn, TRIM och ignore_errors |
-| Uppgift 1–3 | Claude som bollplank: idéer, vilka kolumner som behövs och vilka fällor det finns i datan. Själva queries skrivna av mig |
+| Uppgift 1–3 | Claude som bollplank: idéer, vilka kolumner som behövs och vilka fällor det finns i datan. Själva queries skrivna av mig. vissa frågor så gav claude "svaret men med flera luckor så jag behövde fylla i själv. ingen fråga gv claude svaret till helt. |
+
+uppgift 2 fråga 3. claude hjälpa mig med den frågan och jämnförelsen med andra kategorier och var ursprungs iden till frågan
