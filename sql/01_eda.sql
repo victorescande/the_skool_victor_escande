@@ -47,10 +47,21 @@ D SELECT program_name, COUNT(*) AS n_granted
             ORDER BY n_granted DESC;
 
 -- g) Topp 5 län efter antal beviljade ansökningar
-
+ SELECT county, COUNT(*) AS n_granted
+            FROM applications
+            WHERE decision = 'Beviljad'
+              AND county <> 'Flera kommuner'
+            GROUP BY county
+            ORDER BY n_granted DESC
+            LIMIT 5;
 
 -- h) Andel distans och andel bundna utbildningar inom respektive utbildningsområde
-
+SELECT education_area,
+                   ROUND(100.0 * COUNT(*) FILTER (WHERE study_form = 'Distans') / COUNT(*), 1) AS pct_distance,
+                   ROUND(100.0 * COUNT(*) FILTER (WHERE study_form = 'Bunden') / COUNT(*), 1) AS pct_campus
+            FROM applications
+            GROUP BY education_area
+            ORDER BY pct_distance DESC;
 
 -- i) Antal utbildningar som innehåller ordet AI
 
