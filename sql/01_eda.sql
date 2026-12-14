@@ -76,4 +76,4 @@ ORDER BY pct_distance DESC;
 -- i) Antal utbildningar som innehåller ordet AI
 SELECT COUNT(DISTINCT program_name) AS n_ai_programs
 FROM applications
-WHERE program_name LIKE '%AI%';git add . && git commit -m "clean up eda queries + comments" && git push
+WHERE program_name LIKE '%AI%';
