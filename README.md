@@ -54,4 +54,4 @@ duckdb -ui the_skool.duckdb
 | --- | --------------------- |
 | Projektstruktur, `.gitignore`, README-mall | Genererat med Claude som startpunkt |
 | `sql/00_ingest.sql` | Claude granskade Excel-filen och tog fram range, kolumnnamn, TRIM och ignore_errors |
-| Uppgift 1–3 | Claude som bollplank: vilka kolumner och vilka fällor det finns i datan. Själva queries skrivna av mig |
+| Uppgift 1–3 | Claude som bollplank: idéer, vilka kolumner som behövs och vilka fällor det finns i datan. Själva queries skrivna av mig |
